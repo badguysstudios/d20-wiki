@@ -7,7 +7,7 @@ aka:
 role: champion
 species_class: Hellish duck with draconic wings, draconic sorcerer
 played_by: KP
-first_appearance: × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)
+first_appearance: 'Wounded Warrior Project: Capture the Flag'
 status: alive
 summary: A hellish duck kicked out of hell who shot flaming turds out of his butt and outlasted five other champions to capture the flag in the Wounded Warrior Project charity Deathmatch.
 aliases:
@@ -18,9 +18,9 @@ tags:
 ---
 
 <!-- first-appearance -->
-*First appearance: [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover]]*
+*First appearance: [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]]*
 
-**Dave the Doom Duck** is a duck in the way a volcano is a hill: technically, from a distance, if you squint. He came up out of "the hells below" to fight in the [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]] Deathmatch. He pooped wherever he pleased, turned on his own team and lit the rest on fire. He was the last champion standing, and hell was glad to be rid of him.
+**Dave the Doom Duck** is a duck in the way a volcano is a hill: technically, from a distance, if you squint. He came up out of "the hells below" to fight in the [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]] Deathmatch. He pooped wherever he pleased, turned on his own team and lit the rest on fire. He was the last champion standing, and hell was glad to be rid of him.
 
 ## Story
 
@@ -57,12 +57,12 @@ He is a draconic sorcerer. He can put creatures to sleep with a stare and conjur
 
 ## Memorable Quotes
 
-- "Hello, are you my fellow sacrifices?" (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "Don't hurt the chinchillas. Don't hurt the chinchillas. Don't hurt the chinchillas." (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "Hey, this is an all-out Deathmatch." (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "I'm a duck! I'm a freaking duck!… I'm a waterfowl!" (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "Oh, you gave me hell. Let me send you to it myself." (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "I win! I win! Take that, Satan!… They kicked me out of hell. I'll make a new hell." (× Wounded Warrior Project, Capture the Flag charity crossover)
+- "Hello, are you my fellow sacrifices?" (Wounded Warrior Project: Capture the Flag)
+- "Don't hurt the chinchillas. Don't hurt the chinchillas. Don't hurt the chinchillas." (Wounded Warrior Project: Capture the Flag)
+- "Hey, this is an all-out Deathmatch." (Wounded Warrior Project: Capture the Flag)
+- "I'm a duck! I'm a freaking duck!… I'm a waterfowl!" (Wounded Warrior Project: Capture the Flag)
+- "Oh, you gave me hell. Let me send you to it myself." (Wounded Warrior Project: Capture the Flag)
+- "I win! I win! Take that, Satan!… They kicked me out of hell. I'll make a new hell." (Wounded Warrior Project: Capture the Flag)
 
 ## Appearances
-- [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]]
+- [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]]

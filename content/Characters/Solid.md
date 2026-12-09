@@ -4,7 +4,7 @@ type: character
 role: champion
 species_class: Yuan-ti, well-trained in close quarters combat
 played_by: Dan (Nat1Fun)
-first_appearance: × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)
+first_appearance: 'Wounded Warrior Project: Capture the Flag'
 status: dead
 affiliations:
 - Team A (with Beans the Terrible and Grog the Malodorous)
@@ -14,9 +14,9 @@ tags:
 ---
 
 <!-- first-appearance -->
-*First appearance: [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover]]*
+*First appearance: [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]]*
 
-**Solid** is a Yuan-ti champion, "well-trained in close quarters combat" and "all about espionage," who fought in the [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]]. He is a one-eyed snake man with fangs, a stealthy streak and very quick feet. He kicked [[The Box of Chaos]] over the treetops and shoved a hellspawn duck into a river. His past caught up with him in the end: Pyxis had come to the arena hunting the people who killed his family, and Solid was one of them.
+**Solid** is a Yuan-ti champion, "well-trained in close quarters combat" and "all about espionage," who fought in the [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]]. He is a one-eyed snake man with fangs, a stealthy streak and very quick feet. He kicked [[The Box of Chaos]] over the treetops and shoved a hellspawn duck into a river. His past caught up with him in the end: Pyxis had come to the arena hunting the people who killed his family, and Solid was one of them.
 
 ## Story
 
@@ -45,14 +45,14 @@ He fights as an unarmed martial artist. He threw rapid flurries of punches, burn
 
 ## Memorable Quotes
 
-> "Yuan Ti is what they usually call us, but my name is Solid. I am known to be well-trained in close quarters combat." (× Wounded Warrior Project, Capture the Flag charity crossover)
+> "Yuan Ti is what they usually call us, but my name is Solid. I am known to be well-trained in close quarters combat." (Wounded Warrior Project: Capture the Flag)
 
-- "Stealth build, baby." (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "I usually work alone, but maybe I can use them as bait." (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "Worm battle." (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "I believe it's something like a demon." (on lawyers, × Wounded Warrior Project, Capture the Flag charity crossover)
+- "Stealth build, baby." (Wounded Warrior Project: Capture the Flag)
+- "I usually work alone, but maybe I can use them as bait." (Wounded Warrior Project: Capture the Flag)
+- "Worm battle." (Wounded Warrior Project: Capture the Flag)
+- "I believe it's something like a demon." (on lawyers, Wounded Warrior Project: Capture the Flag)
 
-> "yeah i did kill your family that's it." (last words, × Wounded Warrior Project, Capture the Flag charity crossover)
+> "yeah i did kill your family that's it." (last words, Wounded Warrior Project: Capture the Flag)
 
 ## Appearances
-- [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]]
+- [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]]

@@ -244,7 +244,7 @@ His power is vast. He opens portals with a clap, a slam of his hands or chains, 
 - [[Episodes/Season 6/121 - S6E5, Tip to Tip - Part 2 (Richard Knottley v Richard S. Skelman, the leadership Deathmatch)|S6E5, Tip to Tip - Part 2 (Richard Knottley v Richard S. Skelman, the leadership Deathmatch)]]
 - [[Episodes/Season 6/122 - S6 Ep6 — The Hunt for 2 - Part 1 — Team C (Frigidum, Bob the Barbarian, the Duke) v Billy|S6 Ep6 — The Hunt for #2 - Part 1 — Team C (Frigidum, Bob the Barbarian, the Duke) v Billy]]
 - [[Episodes/Season 6/123 - S6E7, The Hunt for 2 - Part 2 (season finale). Team C final - Frigid Doom v Bob the Barbarian v the Duke|S6E7, The Hunt for #2 - Part 2 (season finale). Team C final - Frigid Doom v Bob the Barbarian v the Duke]]
-- [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]]
+- [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]]
 - [[Episodes/Season 7/129 - S7E1 — A Soup Served Cold — DeeDrah v Gazpacho Man Andy Gammage|S7E1 — A Soup Served Cold — DeeDrah v Gazpacho Man Andy Gammage]]
 - [[Episodes/Season 7/130 - S7E2 — Under the Oil Tree — Big Business v Bog Boy|S7E2 — Under the Oil Tree — Big Business v Bog Boy]]
 - [[Episodes/Season 7/131 - S7E3 — Chinchilla the White — Akumu v Jinx|S7E3 — Chinchilla the White — Akumu v Jinx]]

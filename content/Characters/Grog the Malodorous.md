@@ -4,7 +4,7 @@ type: character
 role: champion
 species_class: Centaur
 played_by: JJ
-first_appearance: × Wounded Warrior Project, Capture the Flag charity crossover
+first_appearance: 'Wounded Warrior Project: Capture the Flag'
 status: dead for now
 affiliations:
 - Team Bean
@@ -14,14 +14,14 @@ tags:
 ---
 
 <!-- first-appearance -->
-*First appearance: [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover]]*
+*First appearance: [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]]*
 
 **Grog the Malodorous** was a 7'3" centaur ("part horse," as he put it, "built as a steed") who was pulled into [[The Dread Fortress]] for a charity Capture the Flag Deathmatch. He loved food, singing and above all his own smell, a "natural essence" so potent that people could feel it. He couldn't count, couldn't read and hated riddles, but he ate everything put in front of him, farted his way through a room full of sleeping chinchillas until they woke, put a giant worm off her dinner, and was one of the last two champions standing.
 
 ## Story
 
 ### A Smell You Can Feel
-Grog arrived in the [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]] full of swagger and short on details: "Dang, brother. All I'm going to say right now is that nobody's got a chance… Grog's here to play. He's playing for keeps. Wait, where am I again?" Someone pointed him to the shower down the hall, and he politely declined: "A little zest in your life." When he stretched out, his tunic rode up and his natural essence made eyes water across the room. He loved it. [[Grandmaster Elusia Skypiercer|The Grandmaster]] did not: "It's a smell that you can feel. That is something I never wanted in my life."
+Grog arrived in the [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]] full of swagger and short on details: "Dang, brother. All I'm going to say right now is that nobody's got a chance… Grog's here to play. He's playing for keeps. Wait, where am I again?" Someone pointed him to the shower down the hall, and he politely declined: "A little zest in your life." When he stretched out, his tunic rode up and his natural essence made eyes water across the room. He loved it. [[Grandmaster Elusia Skypiercer|The Grandmaster]] did not: "It's a smell that you can feel. That is something I never wanted in my life."
 
 He was put on a team with [[Beans the Terrible]] and [[Solid]]. Then [[Pyxis]], a sweet-natured mammoth, arrived and announced that he had come looking for "a little fairy, a strange centaur person, and a cobra of some kind" who had killed his loved ones. The first challenge was a kitchen whose tables had to be cleared before anyone could move on, and that was Grog's kind of challenge. Beans shrank the food and fed it to him while his pixies danced in a line and cheered him through the hard parts. "I don't know who this is, but I like his style. I love food," Grog said, and a friendship was born.
 
@@ -56,12 +56,12 @@ In a fight he relied on raw power. He charged off his bionic leg with a war hamm
 - [[Chinchillas]]: woken by his farts, and furious about it.
 
 ## Memorable Quotes
-- "Dang, brother. All I'm going to say right now is that nobody's got a chance… Grog's here to play." (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "A little zest in your life." (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "I taste like a smell." (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "I'm going to have to take this beans guy home. He's pretty funny." (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "He went to the Thai spot and ordered the number six, you know, six spicy." (× Wounded Warrior Project, Capture the Flag charity crossover)
-- "It's me or this dang duck… I have to be the last one standing. I fed you!" (× Wounded Warrior Project, Capture the Flag charity crossover)
+- "Dang, brother. All I'm going to say right now is that nobody's got a chance… Grog's here to play." (Wounded Warrior Project: Capture the Flag)
+- "A little zest in your life." (Wounded Warrior Project: Capture the Flag)
+- "I taste like a smell." (Wounded Warrior Project: Capture the Flag)
+- "I'm going to have to take this beans guy home. He's pretty funny." (Wounded Warrior Project: Capture the Flag)
+- "He went to the Thai spot and ordered the number six, you know, six spicy." (Wounded Warrior Project: Capture the Flag)
+- "It's me or this dang duck… I have to be the last one standing. I fed you!" (Wounded Warrior Project: Capture the Flag)
 
 ## Appearances
-- [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]]
+- [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]]

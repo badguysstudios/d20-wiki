@@ -94,7 +94,7 @@ In [[Episodes/Season 5/107 - S5E9 — Patriotic Punch Up — Bob the Barbarian v
 
 Back in the real timeline, the Arbiter carried on under the Grandmaster and stored Morir's Cataclysm in the box. Its resident was still his shadow, now demanding rent and teeth. At [[Episodes/Live Shows/116 - LIVE at GCX Orlando 2023 — Navik v Ragu (Prego)|GCX Orlando 2023]], summoned at the Arbiter's suggestion, the box arrived when Ragu pooped it out. It asked "What do you want?", took a pair of nunchucks and gave a small blue pill.
 
-During the Ether Drifts, a piece of Thea's skull went in during [[Episodes/Season 6/118 - S6 Ep2 · Ether Drifts Part 1 · TTRPG One Shot (Team A mine mission)|Ether Drifts Part 1]]. In [[Episodes/Season 6/119 - S6 Ep3 — Ether Drifts Part 2 — Team A deathmatch (Atlas v Robbie Clark and the Hunger v Copycat)|Part 2]] the occupant wanted people to knock, was caught napping, complained that he "doesn't get paid enough" after "working forever now," took a credit card, and turned traded tentacles into sashimi that "tastes like puppies." At the [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|Wounded Warrior Project crossover]] it handed out a Vorpal Sword, a Trident of Fish Command, a Hat of Vermin and a potion of giant strength, one item per champion.
+During the Ether Drifts, a piece of Thea's skull went in during [[Episodes/Season 6/118 - S6 Ep2 · Ether Drifts Part 1 · TTRPG One Shot (Team A mine mission)|Ether Drifts Part 1]]. In [[Episodes/Season 6/119 - S6 Ep3 — Ether Drifts Part 2 — Team A deathmatch (Atlas v Robbie Clark and the Hunger v Copycat)|Part 2]] the occupant wanted people to knock, was caught napping, complained that he "doesn't get paid enough" after "working forever now," took a credit card, and turned traded tentacles into sashimi that "tastes like puppies." At the [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project crossover]] it handed out a Vorpal Sword, a Trident of Fish Command, a Hat of Vermin and a potion of giant strength, one item per champion.
 
 ### The Season of Vigilance
 
@@ -167,7 +167,7 @@ Then came [[Episodes/Season 7/137 - S7E9 — Necro-Nightmare — Squiggles v Ray
 - [[Episodes/Season 5/111 - S5E13 — Bone Rust — Ruby Rust v Bone Daddy|S5E13 — Bone Rust — Ruby Rust v Bone Daddy]]
 - [[Episodes/Season 6/118 - S6 Ep2 · Ether Drifts Part 1 · TTRPG One Shot (Team A mine mission)|S6 Ep2 · Ether Drifts Part 1 · TTRPG One Shot (Team A mine mission)]]
 - [[Episodes/Season 6/119 - S6 Ep3 — Ether Drifts Part 2 — Team A deathmatch (Atlas v Robbie Clark and the Hunger v Copycat)|S6 Ep3 — Ether Drifts Part 2 — Team A deathmatch (Atlas v Robbie Clark and the Hunger v Copycat)]]
-- [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]]
+- [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]]
 - [[Episodes/Season 7/129 - S7E1 — A Soup Served Cold — DeeDrah v Gazpacho Man Andy Gammage|S7E1 — A Soup Served Cold — DeeDrah v Gazpacho Man Andy Gammage]]
 - [[Episodes/Season 7/134 - S7E6 — Bone Force — Jerry Bonesman v TD|S7E6 — Bone Force — Jerry Bonesman v TD]]
 - [[Episodes/Season 7/135 - S7E7 — A Father's Son — Agatha Middlebrooke v Lug Hardblock|S7E7 — A Father's Son — Agatha Middlebrooke v Lug Hardblock]]

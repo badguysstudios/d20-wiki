@@ -1,5 +1,5 @@
 ---
-title: × Wounded Warrior Project, Capture the Flag charity crossover
+title: 'Wounded Warrior Project: Capture the Flag'
 type: episode
 arc: Season 6 (Season of the Trials)
 champions:

@@ -44,6 +44,8 @@ jobs:
         run: npx quartz build
       - name: Add Search Console verification files
         run: cp content/google*.html public/ || true
+      - name: Add redirects for moved pages
+        run: cp -r redirects/episodes public/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

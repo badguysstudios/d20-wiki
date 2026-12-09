@@ -4,7 +4,7 @@ type: character
 role: champion
 species_class: Pixie (fairy), Circle of the Stars druid
 played_by: North Wolf
-first_appearance: × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)
+first_appearance: 'Wounded Warrior Project: Capture the Flag'
 status: dead
 affiliations:
 - Team A, with Solid and Grog the Malodorous
@@ -15,9 +15,9 @@ tags:
 ---
 
 <!-- first-appearance -->
-*First appearance: [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover]]*
+*First appearance: [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]]*
 
-**Beans the Terrible** was a tiny pixie with kaleidoscope wings, a dance troupe of fellow pixies, and a mouth that never stopped running. He was pulled into the Void for the [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]] and spent most of it being kind to things that were trying to kill him. The Acolytes chanted his name, the Grandmaster liked him, and his teammate Grog wanted to take him home. He did not leave the arena alive.
+**Beans the Terrible** was a tiny pixie with kaleidoscope wings, a dance troupe of fellow pixies, and a mouth that never stopped running. He was pulled into the Void for the [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]] and spent most of it being kind to things that were trying to kill him. The Acolytes chanted his name, the Grandmaster liked him, and his teammate Grog wanted to take him home. He did not leave the arena alive.
 
 ## Story
 
@@ -58,12 +58,12 @@ He was a druid of the Circle of the Stars. In his starry form he became a floati
 
 ## Memorable Quotes
 
-- "Smells like glorious purpose." ([[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]])
-- "Ask it to be quiet! I'm being asked to ask you." ([[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]])
-- "Hold your freaking horses. I'm a freaking fairy. How dare you?" ([[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]])
-- "The people over there don't know the wrath of beans." ([[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]])
-- "We're going to call this group the Bee Gees. Why? Because we're the bee's knees." ([[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]])
-- "I'm just going to annoy this guy until he gives me something." ([[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]])
+- "Smells like glorious purpose." ([[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]])
+- "Ask it to be quiet! I'm being asked to ask you." ([[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]])
+- "Hold your freaking horses. I'm a freaking fairy. How dare you?" ([[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]])
+- "The people over there don't know the wrath of beans." ([[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]])
+- "We're going to call this group the Bee Gees. Why? Because we're the bee's knees." ([[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]])
+- "I'm just going to annoy this guy until he gives me something." ([[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]])
 
 ## Appearances
-- [[Episodes/Season 6/123 - × Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)|× Wounded Warrior Project, Capture the Flag charity crossover (title not in metadata)]]
+- [[Episodes/Season 6/123 - Wounded Warrior Project - Capture the Flag (charity crossover)|Wounded Warrior Project: Capture the Flag]]
