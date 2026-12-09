@@ -45,7 +45,9 @@ jobs:
       - name: Add Search Console verification files
         run: cp content/google*.html public/ || true
       - name: Add redirects for moved pages
-        run: cp -r redirects/episodes redirects/ep public/
+        run: cp -r redirects/episodes public/
+      - name: Make short episode links (/ep/<key>) and check every target page exists
+        run: python3 tools/make_ep_links.py public
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
