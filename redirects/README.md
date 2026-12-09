@@ -7,14 +7,11 @@ Used by the 24/7 chat bot (and fine anywhere else) because the real page URLs ar
 - The deploy builds the `/ep/` pages itself (`tools/make_ep_links.py public`, after the Quartz build). Nothing to generate by hand.
 - **The deploy fails if a page in the list doesn't exist** (renamed page, typo). The error names the line. Fix that line and push again; the rest of the wiki waits until then.
 
-### New episode (do this in the same push as the new episode page)
-1. Open the new episode page on the live site (or the local build) and copy its address. Use the address as the browser shows it; `%28`-style codes are fine.
-2. Add one line to `ep_links.tsv`: `s7e12<TAB>S07E12<TAB>S7 E12 <Episode Name><TAB><address>`.
-3. Commit and push. Check the Actions run is green, then open `https://blacktome.d20deathmatch.com/ep/s7e12`.
-4. In studio-scripts `d20/247/episodes.tsv`, the episode's 3rd column is `https://blacktome.d20deathmatch.com/ep/s7e12` (see studio-scripts `d20/247/README.md`, "Adding a new episode to the 24/7").
+### New episode
+The list is made in studio-scripts, not edited here: add the episode (with its full page address as `wiki`) to `d20/247/episodes.json`, run `python3 build_lookup.py`, and copy the `ep_links.tsv` it writes over this folder's `ep_links.tsv`. Steps: studio-scripts `d20/247/README.md`, "Adding a new episode to the 24/7". Then push here, check the Actions run is green, and open `https://blacktome.d20deathmatch.com/ep/<key>`.
 
 ### A page gets renamed
-Put its new address in `ep_links.tsv` (and add an old-address redirect below if the old URL is in YouTube descriptions). The short link and the bot don't change.
+Put its new address in `wiki` in studio-scripts `d20/247/episodes.json`, run `build_lookup.py`, copy `ep_links.tsv` here (and add an old-address redirect below if the old URL is in YouTube descriptions). The short link and the bot don't change.
 
 ### Check locally
 `npx quartz build`, then `python3 tools/make_ep_links.py` (checks only, writes nothing).
